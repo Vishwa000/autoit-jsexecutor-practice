@@ -26,7 +26,7 @@ public class AutoItPractice {
 		Runtime.getRuntime().exec("D:\\vichu_claz\\Selenium\\AutoIT.exe");
 
 		Thread.sleep(5000);
-//		browser.quit();
+		browser.quit();
 	}
 
 }
